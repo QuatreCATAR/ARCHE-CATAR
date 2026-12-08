@@ -175,108 +175,62 @@ Les relations intellectuelles ne sont pas codées dans le logiciel mais construi
 
 ## Licence
 
-Apache License
-Version 2.0, January 2004
-http://www.apache.org/licenses/
+Le projet CORPUS-CATAR repose sur une distinction entre le logiciel ARCHE-CATAR et le Corpus CATAR.
 
-TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+### Logiciel ARCHE-CATAR
 
-1. Definitions.
+Le code source du logiciel ARCHE-CATAR est distribué sous licence :
 
-"License" shall mean the terms and conditions for use, reproduction,
-and distribution as defined by Sections 1 through 9 of this document.
+**Apache License 2.0**
 
-"Licensor" shall mean the copyright owner or entity authorized by
-the copyright owner that is granting the License.
+Cette licence autorise notamment :
 
-"Legal Entity" shall mean the union of the acting entity and all
-other entities that control, are controlled by, or are under common
-control with that entity.
+- l'utilisation ;
+- l'étude ;
+- la modification ;
+- la redistribution ;
+- l'intégration dans d'autres projets ;
 
-"You" (or "Your") shall mean an individual or Legal Entity
-exercising permissions granted by this License.
+dans les conditions prévues par la licence Apache 2.0.
 
-"Source" form shall mean the preferred form for making modifications.
+---
 
-"Object" form shall mean any form resulting from mechanical
-transformation or translation of a Source form.
+### Corpus CATAR
 
-"Work" shall mean the work of authorship made available under the
-License.
+Le Corpus CATAR est distribué sous licence :
 
-"Derivative Works" shall mean any work based on the Work.
+**Creative Commons Attribution - Pas de modification 4.0 International (CC BY-ND 4.0)**
 
-"Contribution" shall mean any work intentionally submitted to the
-Licensor for inclusion in the Work.
+Cette licence autorise :
 
-"Contributor" shall mean Licensor and any individual or Legal Entity
-on behalf of whom a Contribution has been received.
+- la consultation ;
+- le partage ;
+- la diffusion ;
+- la citation ;
 
-2. Grant of Copyright License.
+à condition de mentionner l'auteur.
 
-Subject to the terms and conditions of this License, each Contributor
-grants You a perpetual, worldwide, non-exclusive, no-charge,
-royalty-free, irrevocable copyright license to reproduce, prepare
-Derivative Works of, publicly display, publicly perform, sublicense,
-and distribute the Work and such Derivative Works.
+En revanche, cette licence n'autorise pas :
 
-3. Grant of Patent License.
+- la modification du corpus ;
+- l'adaptation du corpus ;
+- la publication de versions modifiées du corpus ;
+- la création d'œuvres dérivées à partir du corpus.
 
-Subject to the terms and conditions of this License, each Contributor
-grants You a perpetual, worldwide, non-exclusive, no-charge,
-royalty-free, irrevocable patent license to make, have made, use,
-offer to sell, sell, import, and otherwise transfer the Work.
+Le Corpus CATAR doit être conservé dans son intégrité documentaire.
 
-4. Redistribution.
+---
 
-You may reproduce and distribute copies of the Work or Derivative
-Works thereof in any medium, with or without modifications, and in
-Source or Object form, provided that You meet the following
-conditions:
+### Principe général
 
-(a) You must give any other recipients of the Work or Derivative
-Works a copy of this License; and
+Le logiciel ARCHE-CATAR est libre d'évoluer.
 
-(b) You must cause any modified files to carry prominent notices
-stating that You changed the files; and
+Le Corpus CATAR constitue la référence documentaire originale utilisée par le logiciel et demeure soumis à sa propre licence de diffusion.
 
-(c) You must retain, in the Source form of any Derivative Works,
-all copyright, patent, trademark, and attribution notices from
-the Source form of the Work; and
+Cette séparation permet :
 
-(d) If the Work includes a "NOTICE" text file, any Derivative
-Works must include a readable copy of the attribution notices.
-
-5. Submission of Contributions.
-
-Unless You explicitly state otherwise, any Contribution submitted
-for inclusion in the Work shall be under the terms of this License.
-
-6. Trademarks.
-
-This License does not grant permission to use the trade names,
-trademarks, service marks, or product names of the Licensor.
-
-7. Disclaimer of Warranty.
-
-Unless required by applicable law or agreed to in writing,
-Licensor provides the Work on an "AS IS" BASIS, WITHOUT WARRANTIES
-OR CONDITIONS OF ANY KIND.
-
-8. Limitation of Liability.
-
-In no event and under no legal theory shall any Contributor be
-liable for damages arising out of the use of the Work.
-
-9. Accepting Warranty or Additional Liability.
-
-While redistributing the Work, You may choose to offer support,
-warranty, indemnity, or other liability obligations only on Your
-own behalf.
-
-END OF TERMS AND CONDITIONS
-
-Licence
-ARCHE-CATAR est distribué sous licence Apache License 2.0.
+- l'amélioration du logiciel ;
+- la contribution technique au projet ;
+- la protection du contenu du Corpus CATAR.
 
 Voir le fichier LICENSE pour le texte complet de la licence.
