@@ -1,0 +1,7 @@
+numpy
+pandas
+pyarrow
+PyQt5
+python-dateutil
+six
+tzdata
