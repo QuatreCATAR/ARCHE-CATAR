@@ -1,7 +1,7 @@
 # ARCHE-CATAR
 Logiciel interactif de conversation avec agent spécialisé sur la connaissance universelle issue du Corpus Catar.
 
-![Couverture-LE-CARRE-CATAR](https://github.com/QuatreCATAR/Catar-modeles-schemas-images/blob/main/Catar-11-couverture-livres/Le%20carr%C3%A9%20catar.jpg)
+![Couverture-LE-CARRE-CATAR](https://github.com/QuatreCATAR/ARCHE-CATAR/blob/main/Version-source/assets/capture/arche.jpg)
 
 ## Présentation
 
