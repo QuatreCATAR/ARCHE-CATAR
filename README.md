@@ -3,7 +3,7 @@ Logiciel interactif de conversation avec agent spécialisé sur la connaissance 
 
 ## Aperçu
 
-![ARCHE-CATAR](assets/capture/arche.jpg)
+![Aperçu ARCHE-CATAR](assets/capture/arche.jpg)
 
 ## Présentation
 
