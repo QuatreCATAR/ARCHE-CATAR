@@ -1,0 +1,68 @@
+ARCHE-CATAR
+
+POLITIQUE DE LICENCE DU PROJET
+
+Le projet ARCHE-CATAR distingue deux éléments :
+
+1. Le logiciel ARCHE-CATAR
+2. Le Corpus CATAR
+
+--------------------------------------------------
+
+LOGICIEL ARCHE-CATAR
+
+Le code source du logiciel ARCHE-CATAR est distribué sous la licence :
+
+Apache License 2.0
+
+Cette licence s'applique notamment aux éléments suivants :
+
+- src/
+- run.py
+- rag_engine.py
+- build_rag_index.py
+- config.json
+- scripts et fichiers de configuration associés
+
+Le texte complet de la licence Apache 2.0 est disponible à l'adresse :
+
+https://www.apache.org/licenses/LICENSE-2.0
+
+--------------------------------------------------
+
+CORPUS CATAR
+
+Le Corpus CATAR est distribué sous la licence :
+
+Creative Commons Attribution
+Pas de modification 4.0 International
+(CC BY-ND 4.0)
+
+Cette licence s'applique notamment aux éléments suivants :
+
+- corpus/thematic/
+- corpus/llm/
+- corpus/originals/
+- tout document constituant le Corpus CATAR
+
+Le Corpus CATAR peut être consulté, partagé et diffusé sous réserve de respecter les conditions de la licence.
+
+Les modifications, adaptations ou publications dérivées du Corpus CATAR ne sont pas autorisées sans autorisation de l'auteur.
+
+Texte complet de la licence :
+
+https://creativecommons.org/licenses/by-nd/4.0/
+
+--------------------------------------------------
+
+PRINCIPE GÉNÉRAL
+
+Le logiciel ARCHE-CATAR peut évoluer librement conformément à la licence Apache 2.0.
+
+Le Corpus CATAR demeure la référence documentaire originale utilisée par le logiciel et reste soumis à sa propre licence de diffusion.
+
+Cette séparation permet :
+
+- l'amélioration du logiciel ;
+- la contribution technique au projet ;
+- la protection de l'intégrité du Corpus CATAR.
