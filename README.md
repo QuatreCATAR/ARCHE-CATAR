@@ -1,6 +1,10 @@
 # ARCHE-CATAR
 Logiciel interactif de conversation avec agent spécialisé sur la connaissance universelle issue du Corpus Catar.
 
+## Aperçu
+
+![ARCHE-CATAR](assets/capture/arche)
+
 ## Présentation
 
 ARCHE-CATAR est une interface documentaire permettant d'interroger le Corpus CATAR à l'aide d'une intelligence artificielle.
